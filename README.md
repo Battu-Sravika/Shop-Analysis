@@ -31,11 +31,11 @@ Power BI| Data Visualization & Dashboard
 
 ![Main Dashboard](dashboard.jpeg)
 
-![Dashboard Filter 1](dashboard filter-1.jpeg)
+![Dashboard Filter 1](dashboardfilter-1.jpeg)
 
-![Dashboard Filter 2](dashboard filter-2.jpeg)
+![Dashboard Filter 2](dashboardfilter-2.jpeg)
 
-![Dashboard Filter 3](dashboard filter-3.jpeg)
+![Dashboard Filter 3](dashboardfilter-3.jpeg)
 
 💡 Key Insights
 
