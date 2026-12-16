@@ -29,7 +29,13 @@ Power BI| Data Visualization & Dashboard
 
 📊 Dashboard Preview
 
-Dashboard screenshots will be displayed here.
+![Main Dashboard](dashboard.jpeg)
+
+![Dashboard Filter 1](dashboard filter-1.jpeg)
+
+![Dashboard Filter 2](dashboard filter-2.jpeg)
+
+![Dashboard Filter 3](dashboard filter-3.jpeg)
 
 💡 Key Insights
 
