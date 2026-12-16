@@ -1,4 +1,4 @@
-🛍️ Shop Analysis – Customer Shopping Behavior
+# 🛍️ Shop Analysis – Customer Shopping Behavior
 
 📌 Project Overview
 
